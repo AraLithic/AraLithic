@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Umair,<br>🧠 I’m a scientist deeply curious about High Performance Computing (HPC), Astrophysics, Molecular Biology and Quantitative Finance systems and how software interacts with hardware at scale to crush out every bit of memory and processing power.<br>Right now, I’m building my foundations step by step - focusing on clear thinking, strong fundamentals, and performance-aware programming.<br><br>🚀 What I’m Currently Learning<br><br>🐧 Linux & Systems Fundamentals<br>🧩 Computer Architecture & Memory Hierarchy<br>🔁 Parallel Computing Concepts<br>🧮 Numerical Computing Basics<br>🛠️ Git, Build Systems & Engineering Workflow<br><br>I believe understanding how things work internally matters more than chasing tools.
+👋 Hi, I’m Umair,<br>🧠 I’m a Jr. Scientist at Oak Ridge National Laboratory, interested in High Performance Scientific Computing, Computational Spectral Astrophysics and Computational Molecular Biology. My research includes exoplanetary spectroscopy, volatile studies of Enceladus during my NASA internship, and computational protein folding at Oak Ridge National Laboratory. I also deal with Navigation Computers and Computer Vision. 
 
 
 ## 🌐 Socials:
