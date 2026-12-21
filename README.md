@@ -1,6 +1,7 @@
 # 💫 About Me:
-👋 Hi, I’m Umair,<br>🧠 I’m a Jr. Scientist at Oak Ridge National Laboratory, interested in High Performance Scientific Computing, Computational Spectral Astrophysics and Computational Molecular Biology. My research includes exoplanetary spectroscopy, volatile studies of Enceladus during my NASA internship, and computational protein folding at Oak Ridge National Laboratory. I also deal with Navigation Computers and Computer Vision. 
+👋 Hi, I’m Umair,<br>🧠 I’m a Jr. Scientist at Oak Ridge National Laboratory, I am trying to build my career in Industrial, Defense and Space Research. Interested in High Performance Scientific Computing, Computational Spectral Astrophysics and Computational Molecular Biology. My research includes exoplanetary spectroscopy, volatile studies of Enceladus during my NASA internship, and computational protein folding at Oak Ridge National Laboratory. I also deal with Navigation Computers and Computer Vision. 
 
+## INTJ
 
 ## 🌐 Socials:
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23030a0f.svg?logo=githubpages&logoColor=00d4ff)](https://aralithic.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sayed-umair-ali-bb73133a8) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aralithic@gmail.com)
