@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Umair,<br>🧠 I’m a Jr. Scientist at Oak Ridge National Laboratory, I am trying to build my career in Industrial, Defense and Space Research. Interested in High Performance Scientific Computing, Computational Spectral Astrophysics and Computational Molecular Biology. My research includes exoplanetary spectroscopy, volatile studies of Enceladus during my NASA internship, and computational protein folding at Oak Ridge National Laboratory. I also deal with Navigation Computers and Computer Vision. 
+👋 Hi, I’m Umair,<br>🧠 I’m a Jr. Researcher at Oak Ridge National Laboratory, I aspire to build my career in Industrial, Defense and Space Research in the United States, for the United States where skills are valued over caste. Interested in High Performance Scientific Computing, Computational Spectral Astrophysics and Computational Molecular Biology. My research includes exoplanetary spectroscopy, volatile studies of Enceladus during my NASA internship, and computational protein folding at Oak Ridge National Laboratory. I also deal with Navigation Computers and Computer Vision. 
 
 ## INTJ
 
